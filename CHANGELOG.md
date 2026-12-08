@@ -1,4 +1,4 @@
-### Version 2026.10.20.03.37 [ October 20th 2026 ]
+### Version 2026.11.25.04.17 [ November 25th 2026 ]
 *   **Technical Style & Logic:**
     *   Fonts, the status line and the timeline's row height follow gamepad mode on PC. (console only before)
     *   A window open in gamepad mode on PC takes the controller, as on console.
