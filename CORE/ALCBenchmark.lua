@@ -31,7 +31,7 @@ ALCBenchmark = {}
 local AB = ALCBenchmark
 
 local NAME = "ALCBenchmark"
-AB.VERSION = "2026.11.25.04.17"
+AB.VERSION = "2026.12.08.22.31"
 local THEME = LibAPH.THEME
 local GS = {}
 local TIMING = {
