@@ -1,6 +1,6 @@
 ## Title: |c9CD04CALC Benchmark|r
 ## AddOnVersion: 26120822
-## Version: 2026.12.08.22.31
+## Version: 2026.12.08.22.55
 ## Author: |ca500f3A|r|cb400e6P|r|cc300daH|r|cd200cdO|r|ce100c1NlC|r
 ## APIVersion: 101051 101052
 ## Description: Tests every Auto Lua Memory Cleaner method, Memory Garbage Collector and Shissu's LUA Memory against the game on its own, with a loading screen step, and shows Lua memory, the add-on pool and what each freed. Type /alcbench.
