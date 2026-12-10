@@ -1,0 +1,26 @@
+[b][COLOR="Orange"]Version 2026.10.20.03.37[/COLOR]: [COLOR="Gray"][i](10/20/2026)[/i][/COLOR][/b]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Technical Style & Logic:[/COLOR][/b][/SIZE]
+[LIST]
+[*] Fonts, the status line and the timeline's row height follow gamepad mode on [COLOR="#FF69B4"]PC[/COLOR]. [COLOR="Gray"][i]([COLOR="#FF69B4"]console[/COLOR] only before)[/i][/COLOR]
+[*] A window open in gamepad mode on [COLOR="#FF69B4"]PC[/COLOR] takes the controller, as on [COLOR="#FF69B4"]console[/COLOR].
+[*] [COLOR="Lime"]ALL TEST[/COLOR] and [COLOR="Lime"]ALC ONLY TEST[/COLOR], and their commands, hide when the add-on they test isn't loaded.
+[*] Shissu's LUA Memory without a saved delay: the benchmark runs the same full collection itself, since [COLOR="#00FFFF"]/slm[/COLOR] clean stops with an error after it cleans.
+[*] Less work each frame while a test runs, and the timeline's detail text makes less garbage.
+[*] A phase's last sample and its End value come from one memory reading, so memory freed as the phase ends no longer marks the test as edited.
+[*] The window keeps its own spot and size in keyboard and gamepad mode on [COLOR="#FF69B4"]PC[/COLOR].
+[/LIST]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Bug Report:[/COLOR][/b][/SIZE]
+[LIST]
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]Settings section[/COLOR] with your test settings. [COLOR="Gray"][i](Advanced options included)[/i][/COLOR]
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]Bug report[/COLOR] to the ALC Benchmark menu, so it opens on [COLOR="#FF69B4"]console[/COLOR] too.
+[*] Works on [COLOR="#FF69B4"]console[/COLOR] and in gamepad mode on [COLOR="#FF69B4"]PC[/COLOR], with stick controls and Options on Y.
+[*] [COLOR="#00FFFF"]/alcbenchbugreport[/COLOR] and [COLOR="#00FFFF"]/alcbenchbug[/COLOR] work on [COLOR="#FF69B4"]console[/COLOR] too now.
+[/LIST]
+
+[b][COLOR="Orange"]Version 2026.10.18.01.41[/COLOR]: [COLOR="Gray"][i](10/18/2026)[/i][/COLOR][/b]
+
+[LIST]
+[*] Initial public release.
+[/LIST]

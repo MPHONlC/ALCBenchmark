@@ -1,0 +1,12 @@
+<Bindings>
+    <Layer name="SI_KEYBINDINGS_LAYER_GENERAL">
+        <Category name="ALC Benchmark">
+            <Action name="ALCBENCH_TOGGLE">
+                <Down>ALCBenchmark.Pad.KeyToggle()</Down>
+            </Action>
+            <Action name="ALCBENCH_FOCUS">
+                <Down>ALCBenchmark.Pad.ToggleFocus()</Down>
+            </Action>
+        </Category>
+    </Layer>
+</Bindings>
